@@ -65,3 +65,5 @@ The reason why we chose to have a separate sensor to measure temperature is that
 </tr>
 </table>
 
+
+##Milestones
