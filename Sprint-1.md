@@ -27,6 +27,8 @@
    * As a user, I want the precipitation data to be displayed in the Wio Terminal so that I can check the current downfall.
    * As a user, I want the precipitation to be displayed in a desktop application so that I can monitor possible downfall outside from my computer.
 
+Requirements 5-\* can be found in [Sprint 2](https://git.chalmers.se/courses/dit113/2024/group-17/project/-/wikis/Sprint-2)
+
 ## Timeline
 
 Sprint 1 **|** Delivery : April 21st 2024
