@@ -30,7 +30,7 @@ By analyzing and displaying these values, the user can access the weather data a
 <details>
 <summary>Grove - Temperature & Humidity Sensor (DHT11)</summary>
 
-This sensor will only be used for measuring the humidity as we will use a [separate sensor](https://wiki.seeedstudio.com/Grove-Temperature_Sensor_V1.2/) to measure temperature 
+This sensor will only be used for measuring the humidity as we will use a [separate sensor](https://wiki.seeedstudio.com/Grove-Temperature_Sensor_V1.2/) to measure temperature
 
 </details>
 
@@ -44,9 +44,9 @@ This sensor will only be used for measuring the humidity as we will use a [separ
 <td>
 
 <details>
-<summary>Grove - Temperature Sensor V1.2 </summary>
+<summary>Grove - Temperature Sensor V1.2</summary>
 
-The reason why we chose to have a separate sensor to measure temperature is that the [combined sensor](https://wiki.seeedstudio.com/Grove-TemperatureAndHumidity_Sensor/) does not measure temperatures below 0 degrees 
+The reason why we chose to have a separate sensor to measure temperature is that the [combined sensor](https://wiki.seeedstudio.com/Grove-TemperatureAndHumidity_Sensor/) does not measure temperatures below 0 degrees
 
 </details>
 
@@ -65,5 +65,10 @@ The reason why we chose to have a separate sensor to measure temperature is that
 </tr>
 </table>
 
+## Milestones
 
-##Milestones
+This project has two main milestones
+
+Sprint 1 | R1, R2, R3, R4
+
+Sprint 2 | R5, R6
