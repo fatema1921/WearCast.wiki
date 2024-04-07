@@ -74,3 +74,7 @@ This project has two main milestones; [Sprint 1](https://git.chalmers.se/courses
 [Sprint 1 Requirements](https://git.chalmers.se/courses/dit113/2024/group-17/project/-/wikis/Sprint-1#list-of-requirements) | R1, R2, R3, R4
 
 [Sprint 2 Requirements](https://git.chalmers.se/courses/dit113/2024/group-17/project/-/wikis/Sprint-2#list-of-requirements) | R5, R6
+
+## System Architecture 
+
+[System Architecture Diagram](https://git.chalmers.se/courses/dit113/2024/group-17/project/-/wikis/System-Architecture-Diagram)
