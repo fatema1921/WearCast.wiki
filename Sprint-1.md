@@ -8,7 +8,7 @@
 * Create basic desktop application
   * Implement basic functionality to display processed data from the sensors
 
-## System Requirements
+## List of Requirements
 
 1. The system shall be able to measure the temperature outside.
    * As a user, I want access to the temperature data so that I know the temperature outside.
