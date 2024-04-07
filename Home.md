@@ -67,8 +67,10 @@ The reason why we chose to have a separate sensor to measure temperature is that
 
 ## Milestones
 
-This project has two main milestones
+This project has two main milestones; [Sprint 1](https://git.chalmers.se/courses/dit113/2024/group-17/project/-/wikis/Sprint-1) and [Sprint 2](https://git.chalmers.se/courses/dit113/2024/group-17/project/-/wikis/Sprint-2).
 
-Sprint 1 | R1, R2, R3, R4
+### System Requirements
 
-Sprint 2 | R5, R6
+[Sprint 1 Requirements](https://git.chalmers.se/courses/dit113/2024/group-17/project/-/wikis/Sprint-1#list-of-requirements) | R1, R2, R3, R4
+
+[Sprint 2 Requirements](https://git.chalmers.se/courses/dit113/2024/group-17/project/-/wikis/Sprint-2#list-of-requirements) | R5, R6
