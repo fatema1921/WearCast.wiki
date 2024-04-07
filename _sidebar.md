@@ -5,7 +5,7 @@
 <details>
 <summary>
 
-**Sprints**
+**Sprints ↓**
 
 </summary>
 
@@ -17,7 +17,7 @@
 <details>
 <summary>
 
-**Miscellaneous**
+**Miscellaneous ↓**
 
 </summary>
 
