@@ -1,3 +1,3 @@
 # System Architecture Diagram
 
-![Software Architecture Diagram-SystemDesign-1.drawio.svg](uploads/0eebda3f0ff7cb4f1653038188527726/Software_Architecture_Diagram-SystemDesign-1.drawio.svg)
+![Software Architecture Diagram-SystemDesign-1.drawio (1).svg](uploads/1ab98be77484d5903646ef502e9e3660/Software_Architecture_Diagram-SystemDesign-1.drawio__1_.svg)
