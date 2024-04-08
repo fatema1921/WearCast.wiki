@@ -22,7 +22,7 @@
    * As a user, I want access to the light intensity data so that I know how bright it is outside.
    * As a user, I want the light intensity levels to be displayed in the Wio Terminal so that I can check the current brightness outside.
    * As a user, I want the light intensity levels to be displayed in a desktop application so that I can monitor the levels of brightness outside from my computer.
-4. The system shall be able to measure the light intensity outside.
+4. The system shall be able to measure the precipitation  outside.
    * As a user, I want access to the precipitation data so that I know if there is any downfall outside.
    * As a user, I want the precipitation data to be displayed in the Wio Terminal so that I can check the current downfall.
    * As a user, I want the precipitation to be displayed in a desktop application so that I can monitor possible downfall outside from my computer.
