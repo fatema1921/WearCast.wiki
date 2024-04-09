@@ -18,13 +18,6 @@ By analyzing and displaying these values, the user can access the weather data a
 <th>URL</th>
 </tr>
 <tr>
-<td>Grove - Light Sensor</td>
-<td>
-
-[Light Sensor | Seeed Studio Wiki](https://wiki.seeedstudio.com/Grove-Light_Sensor/)
-</td>
-</tr>
-<tr>
 <td>
 
 <details>
