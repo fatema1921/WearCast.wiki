@@ -21,11 +21,6 @@ By analyzing and displaying these values, the user can access the weather data a
 <td>Grove - Light Sensor</td>
 <td>
 
-[Light Sensor | Seeed Studio Wiki](https://wiki.seeedstudio.com/Grove-Light_Sensor/)
-</td>
-</tr>
-<tr>
-<td>
 
 <details>
 <summary>Grove - Temperature & Humidity Sensor (DHT11)</summary>
@@ -60,10 +55,6 @@ The reason why we chose to have a separate sensor to measure temperature is that
 <td>Grove - Water Sensor</td>
 <td>
 
-[Water Sensor | Seeed Studio Wiki](https://wiki.seeedstudio.com/Grove-Water_Sensor/)
-</td>
-</tr>
-</table>
 
 ## Milestones
 
