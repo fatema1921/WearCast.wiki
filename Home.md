@@ -6,10 +6,9 @@
 
 The project _“WearCast”_ is a two-tier system designed to give the user suggestions for appropriate clothing based on current weather conditions. 
 
-Using sensors integrated with a Wio Terminal the system is able to gather raw data of different weather parameters such as temperature and humidity. These sensors continuously gather data on the surrounding environment, which is processed and then transmitted to a desktop application to be displayed as separate sensor values. The system is connected to LED sensor and it adjust the colour of it to red or blue to visually represent the temperature.
+Using sensors integrated with a Wio Terminal the system is able to gather raw data of different weather parameters such as temperature and humidity. These sensors continuously gather data on the surrounding environment, which is processed and then transmitted to a website to be displayed as separate sensor values. The system is also connected to a LED sensor that changes colors to red or blue to visually represent the temperature.
 
-
-By analyzing and displaying these values, the user can access the weather data alongside tailored clothing suggestions and empowering massages. This ensures that the user is always well-prepared and fashionably attired for any weather scenario with a high confidence.
+By analyzing and displaying these values, the user can access the weather data alongside tailored clothing suggestions and empowering messages. This ensures that the user is always well-prepared and fashionably attired for any weather scenario. 
 
 ## System Sensors
 
