@@ -21,6 +21,11 @@ By analyzing and displaying these values, the user can access the weather data a
 <td>Grove - Light Sensor</td>
 <td>
 
+[Light Sensor | Seeed Studio Wiki](https://wiki.seeedstudio.com/Grove-Light_Sensor/)
+</td>
+</tr>
+<tr>
+<td>
 
 <details>
 <summary>Grove - Temperature & Humidity Sensor (DHT11)</summary>
@@ -55,19 +60,24 @@ The reason why we chose to have a separate sensor to measure temperature is that
 <td>Grove - Water Sensor</td>
 <td>
 
+[Water Sensor | Seeed Studio Wiki](https://wiki.seeedstudio.com/Grove-Water_Sensor/)
+</td>
+</tr>
+</table>
 
 ## Milestones
 
 This project has three main milestones:
 
 1. Milestone v1.0 for [Sprint 1](https://git.chalmers.se/courses/dit113/2024/group-17/project/-/wikis/Sprint-1)
-2. Milestone %"Sprint 2" for [Sprint 2](https://git.chalmers.se/courses/dit113/2024/group-17/project/-/wikis/Sprint-2)
+2. Milestone v1.5 for [Sprint 2](https://git.chalmers.se/courses/dit113/2024/group-17/project/-/wikis/Sprint-2)
+3. Milestone v2.0 for [Sprint 2](https://git.chalmers.se/courses/dit113/2024/group-17/project/-/wikis/Sprint-2)
 
 #### System Requirements
 
 → [Sprint 1 Requirements](https://git.chalmers.se/courses/dit113/2024/group-17/project/-/wikis/Sprint-1#list-of-requirements) | R1, R2, R3, R4
 
-→ [Sprint 2 Requirements](https://git.chalmers.se/courses/dit113/2024/group-17/project/-/wikis/Sprint-2#list-of-requirements) | R5, R6
+→ [Sprint 2 Requirements](https://git.chalmers.se/courses/dit113/2024/group-17/project/-/wikis/Sprint-2#list-of-requirements) | R5, R6, R7, R8
 
 ## System Architecture
 
