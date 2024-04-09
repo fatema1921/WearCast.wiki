@@ -49,13 +49,6 @@ The reason why we chose to have a separate sensor to measure temperature is that
 [Temperature Sensor | Seeed Studio Wiki](https://wiki.seeedstudio.com/Grove-Temperature_Sensor_V1.2/)
 </td>
 </tr>
-<tr>
-<td>Grove - Water Sensor</td>
-<td>
-
-[Water Sensor | Seeed Studio Wiki](https://wiki.seeedstudio.com/Grove-Water_Sensor/)
-</td>
-</tr>
 </table>
 
 ## Milestones
