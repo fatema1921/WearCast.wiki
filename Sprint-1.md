@@ -2,7 +2,7 @@
 
 ## Objective
 
-* Successfully establish the connections between the Wio Terminal and our sensors \[ issue #1, #2, #3, #4 \]
+* Successfully establish the connections between the Wio Terminal and our sensors \[ issue #1, #2 \]
 * Implement basic functionality to receive and process the raw data from the sensors
 * Implement basic functionality to display processed data from the sensors in Wio Terminal
 * Create basic website
