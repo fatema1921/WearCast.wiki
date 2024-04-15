@@ -16,6 +16,11 @@ _Requirements 1-4 can be found in_ [_Sprint 1_](https://git.chalmers.se/courses/
 8. The system shall have a page dedicated to different styles, each representing a distinct aesthetic or theme.
    * As a user, I want the system to list various styles with corresponding outfit ideas so that I can get fashion-inspiration.
 
+## Milestones
+
+* %"v1.5" 
+* %"v2.0" : final delivery
+
 ## Timeline
 
 Final project delivery : May 17th 2024
