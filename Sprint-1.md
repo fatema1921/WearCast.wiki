@@ -2,11 +2,11 @@
 
 ## Objective
 
-* Successfully establish the connections between the Wio Terminal and our sensors 
-* Implement basic functionality to receive and process raw data from sensors #1 
-* Implement basic functionality to display processed data from sensors in Wio Terminal #1 
+* Successfully establish the connections between the Wio Terminal and our sensors
+* Implement basic functionality to receive and process raw data from sensors #1
+* Implement basic functionality to display processed data from sensors in Wio Terminal #1
 * Create basic website
-  * Implement basic functionality to display processed data from the sensors #2 
+  * Implement basic functionality to display processed data from the sensors #2
 
 ## List of Requirements
 
@@ -24,9 +24,9 @@
 
 _Requirements 5-\* can be found in_ [_Sprint 2_](https://git.chalmers.se/courses/dit113/2024/group-17/project/-/wikis/Sprint-2)
 
-## Milestone
+## Milestones
 
-%"v1.0" 
+* %"v1.0"
 
 ## Timeline
 
