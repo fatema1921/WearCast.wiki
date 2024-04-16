@@ -1,6 +1,6 @@
-⋆｡˚ ☼ ˚｡⋆｡˚☽˚｡⋆  \*ੈ✩‧₊˚ ༄✶˗ˏˋ✩ˎˊ˗‧₊˚
+⋆｡˚ ☼ ˚｡⋆｡˚☽˚｡⋆ \*ੈ✩‧₊˚ ༄✶˗ˏˋ✩ˎˊ˗‧₊˚
 
-### WearCast | Wiki
+## **WearCast** | Wiki
 
 :house: [Home](https://git.chalmers.se/courses/dit113/2024/group-17/project/-/wikis/Home)
 
