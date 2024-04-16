@@ -8,7 +8,7 @@ The project _“WearCast”_ is a two-tier system designed to give the user sugg
 
 Using sensors integrated with a Wio Terminal the system is able to gather raw data of different weather parameters such as temperature and humidity. These sensors continuously gather data on the surrounding environment, which is processed and then transmitted to a website to be displayed as separate sensor values. The system is also connected to a LED sensor that changes colors to red or blue to visually represent the temperature.
 
-By analyzing and displaying these values, the user can access the weather data alongside tailored clothing suggestions and empowering messages. This ensures that the user is always well-prepared and fashionably attired for any weather scenario. 
+By analyzing and displaying these values, the user can access the weather data alongside tailored clothing suggestions and empowering messages. This ensures that the user is always well-prepared and fashionably attired for any weather scenario.
 
 ## System Sensors
 
@@ -47,6 +47,20 @@ The reason why we chose to have a separate sensor to measure temperature is that
 <td>
 
 [Temperature Sensor | Seeed Studio Wiki](https://wiki.seeedstudio.com/Grove-Temperature_Sensor_V1.2/)
+</td>
+</tr>
+<tr>
+<td>
+
+<details>
+<summary>Grove - RGB LED Stick </summary>
+(10 - WS2813 Mini)
+</details>
+
+</td>
+<td>
+
+[RGB LED Stick | Seeed Studio Wiki](https://wiki.seeedstudio.com/Grove-RGB_LED_Stick-10-WS2813_Mini/)
 </td>
 </tr>
 </table>
