@@ -1,1 +1,1 @@
-(uploads/77bd056a0273e609863ba7bb498b755e/GANTT.jpg)
+![GANTT](uploads/a719969657b90e5d3de27112e616d345/GANTT.jpg)
