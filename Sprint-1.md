@@ -11,8 +11,8 @@
 ## List of Requirements
 
 1. **R1 :** The system shall be able to measure the temperature outside.
-   * #1 As a user, I want the temperature to be displayed in the Wio Terminal so that I can check the current temperature.
-   * #2 As a user, I want the temperature to be displayed on a website so that I can monitor the temperature from my computer.
+   * #1 As a user, I want the temperature to be displayed so that I can check the current temperature.
+   * #2 (merged into #1) As a user, I want the temperature to be displayed on a website so that I can monitor the temperature from my computer.
 2. **R2 :** The system shall be able to measure the humidity outside.
    * #5 As a user, I want the level of humidity to be displayed in the Wio Terminal so that I can check how humid it is outside.
    * #6 As a user, I want the humidity level to be displayed on a website so that I can monitor the humidity from my computer.
