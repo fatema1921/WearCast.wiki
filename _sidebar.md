@@ -11,7 +11,7 @@
    * [Gantt](https://git.chalmers.se/courses/dit113/2024/group-17/WearCast/-/wikis/Gantt-Chart-Sprint-1)
 2. [Sprint 2](https://git.chalmers.se/courses/dit113/2024/group-17/project/-/wikis/Sprint-2)
    * [Requirements](https://git.chalmers.se/courses/dit113/2024/group-17/WearCast/-/wikis/Sprint-2#list-of-requirements)
-   * Gantt
+   * [Gantt](https://git.chalmers.se/courses/dit113/2024/group-17/WearCast/-/wikis/Gantt-Chart-Sprint-2)
 
 #### **Miscellaneous**
 
