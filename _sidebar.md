@@ -20,7 +20,7 @@
    * [Gantt Sprint 2](https://git.chalmers.se/courses/dit113/2024/group-17/WearCast/-/wikis/Gantt-Chart-Sprint-2)
    * Sprint 2 Delivery
    * Sprint 2 Challenges
-   * [Retrospective](https://git.chalmers.se/courses/dit113/2024/group-17/WearCast/-/wikis/ Sprint2 Retrospective)
+   * [Retrospective](https://git.chalmers.se/courses/dit113/2024/group-17/WearCast/-/wikis/Sprint-2-Retrospective)
 
 #### **Miscellaneous**
 
