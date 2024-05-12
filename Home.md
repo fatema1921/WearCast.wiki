@@ -10,6 +10,20 @@ Using sensors integrated with a Wio Terminal the system is able to gather raw da
 
 By analyzing and displaying these values, the user can access the weather data alongside tailored clothing suggestions and empowering messages. This ensures that the user is always well-prepared and fashionably attired for any weather scenario.
 
+## Dependencies and Requirements
+
+Prior to the [installation process](https://github.com/michalspano/terminarium/wiki#installation) described in the Readme, the following list of dependencies needs to be installed.
+
+1. [Wio Seeed Terminal](https://www.seeedstudio.com/Wio-Terminal-p-4509.html) (or compatible alternative board)
+2. [Arduino IDE](https://www.arduino.cc/en/software)
+3. Wio Terminal **Board Library** (parsed from [link](https://files.seeedstudio.com/arduino/package_seeeduino_boards_index.json)); more information can be found [here](https://wiki.seeedstudio.com/Wio-Terminal-Getting-Started/#getting-started)
+4. A collection of `Arduino` libraries$`^*`$:
+   * [DHT-Sensors-Non-Blocking](https://github.com/toannv17/DHT-Sensors-Non-Blocking) library, Toan Nguyen
+   * 
+5. Wio Terminal **Grove Sensors**:
+   * the list of the required sensors can be obtained from here.
+6. [`Git`](https://git-scm.com/downloads) is required to be installed in order to clone the repository
+
 ## System Sensors
 
 <table>
@@ -53,8 +67,8 @@ The reason why we chose to have a separate sensor to measure temperature is that
 <td>
 
 <details>
-<summary>Grove - RGB LED Stick </summary>
-(10 - WS2813 Mini)
+<summary>Grove - RGB LED Stick</summary>
+ (10 - WS2813 Mini)
 </details>
 
 </td>
