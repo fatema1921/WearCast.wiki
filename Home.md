@@ -12,17 +12,24 @@ By analyzing and displaying these values, the user can access the weather data a
 
 ## Dependencies and Requirements
 
-Prior to the [installation process](https://github.com/michalspano/terminarium/wiki#installation) described in the Readme, the following list of dependencies needs to be installed.
+Before the [installation process](TBD) described in the Readme, the following list of dependencies needs to be installed.
 
-1. [Wio Seeed Terminal](https://www.seeedstudio.com/Wio-Terminal-p-4509.html) (or compatible alternative board)
+1. [Wio Seeed Terminal](https://www.seeedstudio.com/Wio-Terminal-p-4509.html)
 2. [Arduino IDE](https://www.arduino.cc/en/software)
-3. Wio Terminal **Board Library** (parsed from [link](https://files.seeedstudio.com/arduino/package_seeeduino_boards_index.json)); more information can be found [here](https://wiki.seeedstudio.com/Wio-Terminal-Getting-Started/#getting-started)
-4. A collection of `Arduino` libraries$`^*`$:
-   * [DHT-Sensors-Non-Blocking](https://github.com/toannv17/DHT-Sensors-Non-Blocking) library, Toan Nguyen
-   * 
+3. Wio Terminal [**Board Library**](https://files.seeedstudio.com/arduino/package_seeeduino_boards_index.json) (Read more information [here](https://wiki.seeedstudio.com/Wio-Terminal-Getting-Started/#getting-started))
+4. A collection of **Arduino libraries**: (for libraries with a link to their GitHub repositories, you can download the zip file from the repository and manually add it to your Arduino IDE. For those without any link, you can simply search for their name in the library manager of Arduino IDE.
+   * Seeed Arduino mbed
+   * Seeed Arduino [rpcWifi](https://github.com/Seeed-Studio/Seeed_Arduino_rpcWiFi)
+   * Seeed Arduino [rpcUnified](https://github.com/Seeed-Studio/Seeed_Arduino_rpcUnified)
+   * Seeed Arduino [SFUD](https://github.com/Seeed-Studio/Seeed_Arduino_SFUD)
+   * Seeed Arduino [fs](https://github.com/Seeed-Studio/Seeed_Arduino_FS)
+   * [PubSubClient](https://github.com/knolleary/pubsubclient)
+   * Grove [Temperature and Humidity](https://github.com/Seeed-Studio/Grove_Temperature_And_Humidity_Sensor) sensor 
+   * Seeed Arduino [LCD](https://github.com/Seeed-Studio/Seeed_Arduino_LCD) master
+   * Seeed LED Strip Master
 5. Wio Terminal **Grove Sensors**:
-   * the list of the required sensors can be obtained from here.
-6. [`Git`](https://git-scm.com/downloads) is required to be installed in order to clone the repository
+   * The list of the required sensors can be obtained from [here](https://git.chalmers.se/courses/dit113/2024/group-17/WearCast/-/wikis/Home#system-sensors).
+6. [**Git**](https://git-scm.com/downloads) is required to be installed for cloning the repository
 
 ## System Sensors
 
