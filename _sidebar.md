@@ -24,6 +24,6 @@
 
 #### **Miscellaneous**
 
-* Team Contract
+* [Team Contract](https://git.chalmers.se/courses/dit113/2024/group-17/WearCast/-/wikis/Team-Contract)
 * [System Architecture Diagram](https://git.chalmers.se/courses/dit113/2024/group-17/project/-/wikis/System-Architecture-Diagram)
 * [GANTT](https://git.chalmers.se/courses/dit113/2024/group-17/WearCast/-/wikis/GANTT)
