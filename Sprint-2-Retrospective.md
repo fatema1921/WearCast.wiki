@@ -27,11 +27,16 @@ One such problem happened during iteration 5 when we started dealing with sensor
 
 Additionally,  testing various sensor setups on the Wio terminal and making all of them work together consumed significant time, considering our team's limited hardware experience and the lack of comprehensive tutorials.
 
-e
+- **Svelte framework challenges**
+ 
 In our attempt to create the project website, we initially selected the Svelte framework upon the recommendation of our TAs due to our limited experience in web development. Afterwards, some team members dedicated considerable time to researching and attempting to integrate it into our project. However, following challenges with the framework's complexity, we chose not to use it, which consumed a considerable amount of time.
 
+
+- **Unexpected challenges with weather icon**
 
 Following that, when we encountered unexpected challenges displaying weather icons on the homepage and integrating weather API functionality (issue #24 Enhance-UI-and-weather-icon-integration), resolving these issues took longer than anticipated.
 
 
+
+ 
 In the end, a combination of sickness-related absences, underestimation of issue complexities, and unexpected obstacles led us to reevaluate our project scope. Sadly, we had to make the tough choice of not implementing issues #15 and #12 to meet our project deadlines under revised conditions.
