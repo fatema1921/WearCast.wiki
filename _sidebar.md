@@ -6,7 +6,7 @@
 
 #### Overview
 
-* **Technical Stacks and Tools**
+* [**Technical Stacks and Tools**](https://git.chalmers.se/courses/dit113/2024/group-17/WearCast/-/wikis/Technical-Stack-and-Tools)
 
 #### Milestones & Sprints
 
