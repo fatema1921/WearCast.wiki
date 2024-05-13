@@ -8,7 +8,7 @@ By the time of delivery for sprint 1, the team managed to complete requirement 1
 
 In Sprint 1 we learned how to use new platforms and gained experience in using different programming languages. Even though the team faced several challenges, we stayed proactive, sought solutions, and improved our skills. We learned about working with the Wio terminal, improved our skills by working with Git and Visual Studio Code, and also got basic knowledge of C++ and Arduino IDE. Sprint 1 had the team discover the power of research. Overall it taught us the importance of adaptability and being prepared to handle unknown obstacles as we continue developing our project. 
 
-We used the following concepts from lectures and course material:
+**We used the following concepts from lectures and course material:**
 
 * **Requirement Tracing**:
   * We created a branch for each feature (i.e. user story) and mentioned the corresponding requirement of each issue in its description. Each milestone covers specific issues and requirements that were mentioned under each milestone.
