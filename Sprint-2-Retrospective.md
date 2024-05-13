@@ -27,7 +27,7 @@ One such problem happened during iteration 5 when we started dealing with sensor
 
 Additionally,  testing various sensor setups on the Wio terminal and making all of them work together consumed significant time, considering our team's limited hardware experience and the lack of comprehensive tutorials.
 
-S
+e
 In our attempt to create the project website, we initially selected the Svelte framework upon the recommendation of our TAs due to our limited experience in web development. Afterwards, some team members dedicated considerable time to researching and attempting to integrate it into our project. However, following challenges with the framework's complexity, we chose not to use it, which consumed a considerable amount of time.
 
 
