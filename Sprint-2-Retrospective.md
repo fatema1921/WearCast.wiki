@@ -12,7 +12,7 @@
 
 In our project, we aimed to implement effective project management practices, establish clear project requirements, and thoroughly track and document our changes while remaining careful about possible risks. 
 
-Our project progressed through [Sprint 1](https://git.chalmers.se/courses/dit113/2024/group-17/project/-/wikis/Sprint-1) and [Sprint 2](https://git.chalmers.se/courses/dit113/2024/group-17/project/-/wikis/Sprint-2) . I total including 4 phases(Inception, Elaboration, Construction, Transition), our aim was to complete all planned deliverables by the conclusion of the construction phase. We continuously adjusted our planning and issue timelines as the project progressed.
+Our project progressed through [Sprint 1](https://git.chalmers.se/courses/dit113/2024/group-17/project/-/wikis/Sprint-1) and [Sprint 2](https://git.chalmers.se/courses/dit113/2024/group-17/project/-/wikis/Sprint-2) . In total including 4 phases(Inception, Elaboration, Construction, Transition), our aim was to complete all planned deliverables by the conclusion of the construction phase. We continuously adjusted our planning and issue timelines as the project progressed.
 
 During the elaboration phase, our team carefully gathered requirements, laying the groundwork for later stages. However, as we transitioned into the construction phase, despite our proactive efforts to manage risks and carefully plan our timelines, unexpected challenges happened. 
 
