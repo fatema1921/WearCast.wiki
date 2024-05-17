@@ -10,26 +10,6 @@ Using **sensors** integrated with a **Wio Terminal** the system is able to gathe
 
 By analyzing and displaying these values, the user can access the weather data alongside tailored clothing suggestions and empowering messages. This ensures that the user is always well-prepared and fashionably attired for any weather scenario.
 
-## Dependencies and Requirements
-
-Before the installation process (found in Readme) described in the Readme, the following list of dependencies needs to be installed.
-
-1. [Wio Seeed Terminal](https://www.seeedstudio.com/Wio-Terminal-p-4509.html)
-2. [Arduino IDE](https://www.arduino.cc/en/software)
-3. Wio Terminal [**Board Library**](https://files.seeedstudio.com/arduino/package_seeeduino_boards_index.json) (Read more information [here](https://wiki.seeedstudio.com/Wio-Terminal-Getting-Started/#getting-started))
-4. A collection of **Arduino libraries**: (You can download the zip file from the GitHub repository and manually add it to your Arduino IDE. For some of them, you can simply search for their name in the library manager of Arduino IDE.)
-   * Seeed Arduino [rpcWifi](https://github.com/Seeed-Studio/Seeed_Arduino_rpcWiFi)
-   * Seeed Arduino [rpcUnified](https://github.com/Seeed-Studio/Seeed_Arduino_rpcUnified)
-   * Seeed Arduino [SFUD](https://github.com/Seeed-Studio/Seeed_Arduino_SFUD)
-   * Seeed Arduino [fs](https://github.com/Seeed-Studio/Seeed_Arduino_FS)
-   * [PubSubClient](https://github.com/knolleary/pubsubclient)
-   * Grove [Temperature and Humidity](https://github.com/Seeed-Studio/Grove_Temperature_And_Humidity_Sensor) sensor
-   * Seeed Arduino [LCD](https://github.com/Seeed-Studio/Seeed_Arduino_LCD)
-   * [Adafruit_NeoPixel](https://github.com/adafruit/Adafruit_NeoPixel)
-5. Wio Terminal **Grove Sensors**:
-   * The list of the required sensors can be obtained from [here](https://git.chalmers.se/courses/dit113/2024/group-17/WearCast/-/wikis/Home#system-sensors).
-6. [**Git**](https://git-scm.com/downloads) is required to be installed for cloning the repository
-
 ## System Sensors
 
 <table>
