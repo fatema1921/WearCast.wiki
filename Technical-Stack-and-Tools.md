@@ -31,6 +31,23 @@ Furthermore, MQTT's "publish-subscribe" architecture is a great fit. It allows f
 
 The team's familiarity with MQTT, gained through workshops and lectures, facilitated a smooth learning curve for implementing it within WearCast. The well-documented nature of MQTT further ensured a streamlined development process.
 
-## Git
+## Git: Collaborative Version Control for WearCast
 
-## Miro
+WearCast leverages Git, a distributed version control system (DVCS), to manage code changes and project history effectively. Git offers numerous benefits for collaborative software development:
+
+* **Maintainability and Traceability:** Git allows for tracking all code changes made throughout the project's lifecycle. This enables reverting to previous versions if necessary and identifying the author and rationale behind specific changes.
+* **Improved Collaboration:** Team members can work on different parts of the codebase simultaneously, and Git seamlessly merges these changes. This facilitates efficient collaboration and parallel development.
+* **Branching and Merging:** Git facilitates creating branches for independent development, allowing team members to work on new features or bug fixes without affecting the main codebase. Branches can then be merged back into the main codebase once development is complete.
+* **Communication and Conflict Resolution:** By providing a clear history of changes and code ownership, Git fosters communication among team members. Version control features help identify and resolve conflicts arising from concurrent edits to the codebase.
+
+Overall, Git's functionalities greatly aided the WearCast development process. It ensured the maintainability of the codebase, improved traceability of changes, and streamlined collaboration efforts within the development team.
+
+## Miro: A Collaborative Project Management Tool
+
+Miro, a collaborative online whiteboard platform, played a crucial role in managing the WearCast project. It offered a visual and interactive space for various project management activities:
+
+* **Brainstorming Sessions:** Miro's digital whiteboard facilitated brainstorming sessions, allowing the team to visually capture ideas, explore concepts, and collaboratively plan project functionalities.
+* **Gantt Chart Creation and Maintenance:** The team utilized Miro to create and maintain the project's Gantt chart. This visual representation of project tasks and timelines enabled effective project planning, monitoring progress, and identifying potential bottlenecks.
+* **Kanban Board Management (Supplementing GitLab Issues):** In addition to utilizing the GitLab issues board for bug tracking and task management, the team also employed a Kanban board on Miro. This provided a visual representation of the project workflow, with tasks categorized into stages like "To Do," "In Progress," and "Done." This offered a clear overview of task progress and facilitated communication within the team.
+
+By incorporating Miro's collaborative features, the WearCast team fostered effective communication, enhanced project planning, and streamlined task management, contributing to the project's overall success.
