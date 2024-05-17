@@ -23,4 +23,4 @@ _Requirements 1-4 can be found in_ [_Sprint 1_](https://git.chalmers.se/courses/
 
 ## Timeline
 
-Final project delivery : May 17th 2024
+Final project delivery : May 19th 2024
