@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 ## Week 6: Reaching a Major Milestone and Embracing New Challenges
 
 Week 6 witnessed the culmination of our efforts in Sprint 1 with the successful release of a functional prototype. This milestone marked a significant achievement, showcasing the project's potential and progress. The team then eagerly shifted its focus towards the LED stick, a captivating new addition to the project. Development for the LED stick commenced, while a comprehensive Readme file was created to provide clear documentation for future reference.
@@ -14,7 +16,7 @@ Moving forward, the team will prioritize resolving the challenge of connecting a
 
 Week 7 was a testament to the team's resilience and problem-solving skills. We successfully tackled the implementation of the LED stick, adding another interactive element to the project. Additionally, the team valiantly cracked the code for integrating Svelte files into the project, paving the way for a more dynamic and engaging user experience.
 
-Significant progress was made on Requirement 4, focusing on clothing recommendations. The team made substantial strides towards developing an algorithm that translates sensor data into personalized clothing suggestions. Another major victory was achieved with the successful connection of all sensors simultaneously. This critical step allows for the collection of comprehensive environmental data, forming the foundation for the project's core functionalities.
+Significant progress was made on Requirement 4, focusing on clothing recommendations. The team made substantial strides toward developing an algorithm that translates sensor data into personalized clothing suggestions. Another major victory was achieved with the successful connection of all sensors simultaneously. This critical step allows for the collection of comprehensive environmental data, forming the foundation for the project's core functionalities.
 
 The relentless pursuit of automation yielded positive results as the team made headway in developing an automated build system. This will streamline development workflows and expedite the testing and deployment phases. Additionally, the team confirmed the functionality of the humidity code, ensuring its role in data collection. The successful merging of LED code further solidified the project's progress.
 
@@ -38,7 +40,7 @@ The team will prioritize efficient time management strategies to navigate compet
 
 ## Week 9: Merging Branches and Reaching the Finish Line
 
-Week 9 marked the final push towards project completion. The team diligently focused on merging various branches that had been under development throughout the project. This crucial step involved integrating the functionalities developed on separate branches, ensuring a cohesive and unified final product.
+Week 9 marked the final push toward project completion. The team diligently focused on merging various branches that had been under development throughout the project. This crucial step involved integrating the functionalities developed on separate branches, ensuring a cohesive and unified final product.
 
 Branches related to CI implementation, UI and weather icon enhancements, "About Us" and "StyleCast" page development were meticulously merged. These merges represent the culmination of weeks of individual efforts and solidify the project's overall functionalities.
 
