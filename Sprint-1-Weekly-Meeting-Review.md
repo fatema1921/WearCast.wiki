@@ -2,38 +2,33 @@
 
 ## **Week 1: Team Formation and Groundwork**
 
-**Meeting Highlights:**
+Open discussions were held to understand individual strengths, communication styles, and preferences. This fostered a sense of team spirit and laid the groundwork for effective collaboration.
 
-* **Team Dynamics:** Open discussions were held to understand individual strengths, communication styles, and preferences. This fostered a sense of team spirit and laid the groundwork for effective collaboration.
-* **Management Style:** The team members outlined their preferred management style, emphasizing transparency, open communication, and a focus on team member strengths.
-* **Team Contract:** A collaborative effort resulted in the creation of a team contract. This document outlines shared expectations, communication protocols, and conflict resolution strategies, ensuring everyone is on the same page throughout the project lifecycle.
+The team members outlined their preferred management style, emphasizing transparency, open communication, and a focus on team member strengths.
 
-**Overall:**
+A collaborative effort resulted in the creation of a team contract. This document outlines shared expectations, communication protocols, and conflict resolution strategies, ensuring everyone is on the same page throughout the project lifecycle.
 
 Week 1 was dedicated to team formation and establishing a foundation for a collaborative and productive working environment. The team contract serves as a roadmap for effective communication and conflict resolution, promoting a positive and successful project experience.
 
 ## **Week 2: Project Ideation and Planning**
 
-**Meeting Highlights:**
+The team collaborated to develop a Gantt chart, a visual representation of project tasks and timelines. This serves as a crucial planning tool for tracking progress and managing deadlines.
 
-* **Gantt Chart Creation:** The team collaborated to develop a Gantt chart, a visual representation of project tasks and timelines. This serves as a crucial planning tool for tracking progress and managing deadlines.
-* **Project Brainstorming:** Leveraging the available sensors, the team engaged in a creative brainstorming session, exploring various project ideas and their functionalities.
-* **Idea Selection:** Through a collaborative voting process, the team selected the most promising project idea to pursue. This decision was based on feasibility, resource constraints, and team member interests.
+Leveraging the available sensors, the team engaged in a creative brainstorming session, exploring various project ideas and their functionalities.
 
-**Overall:**
+Through a collaborative voting process, the team selected the most promising project idea to pursue. This decision was based on feasibility, resource constraints, and team member interests.
 
 Week 2 marked significant progress in project planning. The team developed a Gantt chart to guide project execution and successfully narrowed down potential ideas to a single, well-defined project.
 
 ## **Week 3: Technical Considerations and User-Centric Design**
 
-**Meeting Highlights:**
+Discussions were held to research and determine the most suitable programming languages and platforms for project development. This involved evaluating factors such as sensor compatibility, team expertise, and project complexity.
 
-* **Technology Exploration:** Discussions were held to research and determine the most suitable programming languages and platforms for project development. This involved evaluating factors such as sensor compatibility, team expertise, and project complexity.
-* **User Interface Design:** The team began discussions on user interface (UI) design, considering user needs and preferences. This is a crucial step in ensuring a user-friendly and intuitive experience.
-* **Requirements Gathering:** Initial steps were taken in gathering and eliciting requirements from potential users and stakeholders. Understanding these needs will shape the project's functionalities and features.
-* **Software Architecture Diagram:** Initial work began on developing a software architecture diagram. This visual representation will depict the system's components, their interactions, and data flow, promoting a clear understanding of the project's technical structure.
+The team began discussions on user interface (UI) design, considering user needs and preferences. This is a crucial step in ensuring a user-friendly and intuitive experience.
 
-**Overall:**
+Initial steps were taken in gathering and eliciting requirements from potential users and stakeholders. Understanding these needs will shape the project's functionalities and features.
+
+Initial work began on developing a software architecture diagram. This visual representation will depict the system's components, their interactions, and data flow, promoting a clear understanding of the project's technical structure.
 
 Week 3 witnessed the team delve into technical considerations and user-centric design. Exploring technology options and initiating requirements gathering ensured a project foundation that aligns with user needs and technical feasibility. The development of a software architecture diagram will further enhance project clarity and communication.
 
