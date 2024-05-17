@@ -10,61 +10,6 @@ Using **sensors** integrated with a **Wio Terminal** the system is able to gathe
 
 By analyzing and displaying these values, the user can access the weather data alongside tailored clothing suggestions and empowering messages. This ensures that the user is always well-prepared and fashionably attired for any weather scenario.
 
-## System Sensors
-
-<table>
-<tr>
-<th>Sensor</th>
-<th>URL</th>
-</tr>
-<tr>
-<td>
-
-<details>
-<summary>Grove - Temperature & Humidity Sensor (DHT11)</summary>
-
-This sensor will only be used for measuring the humidity as we will use a [separate sensor](https://wiki.seeedstudio.com/Grove-Temperature_Sensor_V1.2/) to measure temperature
-
-</details>
-
-</td>
-<td>
-
-[Temperature & Humidity Sensor | Seeed Studio Wiki](https://wiki.seeedstudio.com/Grove-TemperatureAndHumidity_Sensor/)
-</td>
-</tr>
-<tr>
-<td>
-
-<details>
-<summary>Grove - Temperature Sensor V1.2</summary>
-
-The reason why we chose to have a separate sensor to measure temperature is that the [combined sensor](https://wiki.seeedstudio.com/Grove-TemperatureAndHumidity_Sensor/) does not measure temperatures below 0 degrees
-
-</details>
-
-</td>
-<td>
-
-[Temperature Sensor | Seeed Studio Wiki](https://wiki.seeedstudio.com/Grove-Temperature_Sensor_V1.2/)
-</td>
-</tr>
-<tr>
-<td>
-
-<details>
-<summary>Grove - RGB LED Stick</summary>
- (10 - WS2813 Mini)
-</details>
-
-</td>
-<td>
-
-[RGB LED Stick | Seeed Studio Wiki](https://wiki.seeedstudio.com/Grove-RGB_LED_Stick-10-WS2813_Mini/)
-</td>
-</tr>
-</table>
-
 ## Milestones
 
 This project has three main milestones:
