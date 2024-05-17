@@ -42,7 +42,7 @@ WearCast leverages Git, a distributed version control system (DVCS), to manage c
 
 Overall, Git's functionalities greatly aided the WearCast development process. It ensured the maintainability of the codebase, improved traceability of changes, and streamlined collaboration efforts within the development team.
 
-## Miro: A Collaborative Project Management Tool
+## Miro: Collaborative Project Management Tool
 
 Miro, a collaborative online whiteboard platform, played a crucial role in managing the WearCast project. It offered a visual and interactive space for various project management activities:
 
