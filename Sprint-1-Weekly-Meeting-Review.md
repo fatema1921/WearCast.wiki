@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 ## Week 4: Setting the Stage for Success
 
 This week, the project team hit the ground running, focusing on laying a strong foundation for development. We began by brainstorming a comprehensive list of functionalities to address user needs. Through collaborative efforts, we prioritized and refined these requirements to ensure project feasibility within the given timeframe.
