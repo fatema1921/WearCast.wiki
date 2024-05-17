@@ -18,7 +18,7 @@
 2. [**Sprint 2**](https://git.chalmers.se/courses/dit113/2024/group-17/project/-/wikis/Sprint-2)
    * [Requirements](https://git.chalmers.se/courses/dit113/2024/group-17/WearCast/-/wikis/Sprint-2#list-of-requirements)
    * [Gantt Sprint 2](https://git.chalmers.se/courses/dit113/2024/group-17/WearCast/-/wikis/Gantt-Chart-Sprint-2)
-   * Weekly Meetings Review
+   * [Weekly Meetings Review](https://git.chalmers.se/courses/dit113/2024/group-17/WearCast/-/wikis/Sprint-2-Weekly-Meeting-Review)
    * [Sprint 2 Delivery and Challenges](https://git.chalmers.se/courses/dit113/2024/group-17/WearCast/-/wikis/Sprint-2-Delivery-and-Challenges)
    * [Retrospective](https://git.chalmers.se/courses/dit113/2024/group-17/WearCast/-/wikis/Sprint-2-Retrospective)
 
