@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 ## **Wio Terminal: Powered by C++ and Arduino IDE**
 
 ### C++
@@ -15,7 +17,7 @@ Several factors contributed to selecting Arduino IDE:
 * **Library Management:** The IDE offers a convenient way to install and manage Arduino libraries, essential for expanding functionalities. Upgrading or downgrading libraries for testing becomes effortless.
 * **Learning Resources:** The Arduino community provides ample documentation and tutorials, along with example sketches within the IDE itself. This wealth of resources ensures a smooth learning curve for beginners in microcontroller development.
 
-## WearCast Website
+## WearCast Website: An Interface for Users
 
 As a part of our two-tier system, we developed a website for the user end. We used HTML, CSS, and JavaScript, as well as NPM (Node Package Manager) to create and run the automated build of the web part. For now, the website is not hosted on a server, rather it runs locally.
 
@@ -28,3 +30,7 @@ WearCast utilizes MQTT, a lightweight messaging protocol, for communication betw
 Furthermore, MQTT's "publish-subscribe" architecture is a great fit. It allows for clear separation of sensor readings and other messages by assigning them specific topics. This structure simplifies data organization and retrieval.
 
 The team's familiarity with MQTT, gained through workshops and lectures, facilitated a smooth learning curve for implementing it within WearCast. The well-documented nature of MQTT further ensured a streamlined development process.
+
+## Git
+
+## Miro
