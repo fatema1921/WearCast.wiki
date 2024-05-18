@@ -1,5 +1,5 @@
 
-## iteration 6 
+## Iteration 6 
 
 ```mermaid
     graph TD
@@ -28,10 +28,10 @@
 
 ```
 
-## iteration 7
+## Iteration 7
 
 
-    ```mermaid
+    ```
       graph TD
 
     R7[Iteration 7 Risks]
