@@ -1,1 +1,1 @@
-\[To be added\]
+![GANTT-Sprint-2.jpg](uploads/fe4bcadd6aae86f1795ca2712ea43dbb/GANTT-Sprint-2.jpg)
