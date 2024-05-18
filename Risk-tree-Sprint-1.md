@@ -25,23 +25,3 @@ graph TD
 
 
 
-graph TD
-    R5[Iteration 5 Risks]
-    R5 --> R5_1[Converting Temperature Data to Celsius]
-    R5_1 --> C5_1[Incorrect Conversion Formula]
-    C5_1 --> O5_1[Faulty Measurements]
-
-    R5 --> R5_2[Usage of VS Code for Uploading Sketches]
-    R5_2 --> C5_4[VS Code Configuration Errors]
-    R5_2 --> C5_5[Compatibility Issues with Plugins]
-    R5_2 --> C5_6[Upload Failures]
-    C5_4 --> O5_4[Development Delays]
-    C5_5 --> O5_5[Debugging Challenges]
-    C5_6 --> O5_6[Deployment Problems]
-
-    R5 --> R5_3[Conflicting Schedules]
-    R5_3 --> C5_7[Team Availability Issues]
-    R5_3 --> C5_8[Overlapping Deadlines]
-    C5_7 --> O5_7[Missed Meetings]
-    C5_8 --> O5_8[Project Delays]
-    
