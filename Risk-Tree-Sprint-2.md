@@ -1,10 +1,10 @@
 
-## Iteration 6 
+## week 6 
 
 ```mermaid
     graph TD
 
-    R6[Iteration 6 Risks]
+    R6[week 6 Risks]
     R6 --> R6_1[Setting up the development environment to function optimally     with VS Code]
     R6_1 --> C6_1[Configuration Issues]
     R6_1 --> C6_2[Extension Conflicts]
@@ -29,13 +29,13 @@
 
 ```
 
-## Iteration 7
+## week 7
 
 ```mermaid
     graph TD
 
 
-    R7[Iteration 7 Risks]
+    R7[week 7 Risks]
     R7 --> R7_1[Temperature & Humidity Sensor Malfunctioning]
     R7_1 --> C7_1[Hardware Failure]
     R7_1 --> C7_2[Interference]
@@ -50,12 +50,12 @@
 
  ```
 
-## Iteration 8
+## week 8
 
 ```mermaid
     graph TD
 
-    R8[Iteration 8 Risks]
+    R8[week 8 Risks]
     R8 --> R8_1[Unforeseen Additional Assignments]
     R8_1 --> C8_1[Scope Creep]
     R8_1 --> C8_2[Resource Redistribution]
