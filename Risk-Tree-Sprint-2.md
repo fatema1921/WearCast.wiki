@@ -49,3 +49,35 @@
     C7_4 --> O7_4[Overloaded Team]
 
  ```
+
+## Iteration 8
+
+```mermaid
+    graph TD
+
+    R8[Iteration 8 Risks]
+    R8 --> R8_1[Unforeseen Additional Assignments]
+    R8_1 --> C8_1[Scope Creep]
+    R8_1 --> C8_2[Resource Redistribution]
+    C8_1 --> O8_1[Increased Workload]
+    C8_2 --> O8_2[Impacted Project Priorities]
+
+    R8 --> R8_2[Added Tasks]
+    R8_2 --> C8_3[Unplanned Workload]
+    R8_2 --> C8_4[Skill Gaps]
+    C8_3 --> O8_3[Overwhelmed Team]
+    C8_4 --> O8_4[Training Needs]
+
+    R8 --> R8_3[Sickness]
+    R8_3 --> C8_5[Team Member Illness]
+    R8_3 --> C8_6[Extended Sick Leave]
+    C8_5 --> O8_5[Reduced Productivity]
+    C8_6 --> O8_6[Project Delay]
+
+    R8 --> R8_4[Time Constraints]
+    R8_4 --> C8_7[Tight Deadlines]
+    R8_4 --> C8_8[Schedule Conflicts]
+    C8_7 --> O8_7[Rushed Deliverables]
+    C8_8 --> O8_8[Missed Milestones]
+
+```
