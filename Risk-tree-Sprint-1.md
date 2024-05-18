@@ -1,4 +1,7 @@
 
+## week 1-3 
+
+During weeks 1-3, the project was in its inception and the initial stages of the elaboration phase. At this point, the primary focus was on defining project objectives, establishing its scope, and gathering requirements. Given the early stage of the project and the absence of significant task execution, specific risks were not identified. Instead, efforts were directed towards laying the foundation for the project's success through strategic planning and initial preparations.
 
 ## week 4 
 
