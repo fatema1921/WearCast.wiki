@@ -1,9 +1,9 @@
 ## Objective
 
-*Implement functionality for analysing data to recommend appropriate material and colour for clothing.
-*Develop features to generate recommendations for physical activities based on weather conditions.
-*Incorporate empowering messages into the system to provide users with motivational content.
-*Design and implement a dedicated page showcasing different styles for each weather condition.
+* Implement functionality for analysing data to recommend appropriate material and colour for clothing.
+* Develop features to generate recommendations for physical activities based on weather conditions.
+* Incorporate empowering messages into the system to provide users with motivational content.
+* Design and implement a dedicated page showcasing different styles for each weather condition.
 
 ## List of Requirements
 
