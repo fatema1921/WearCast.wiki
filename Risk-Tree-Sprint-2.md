@@ -5,7 +5,7 @@
     graph TD
 
     R6[Iteration 6 Risks]
-    R6 --> R6_1[Setting up the development environment to function optimally with VS Code]
+    R6 --> R6_1[Setting up the development environment to function optimally     with VS Code]
     R6_1 --> C6_1[Configuration Issues]
     R6_1 --> C6_2[Extension Conflicts]
     C6_1 --> O6_1[Setup Delays]
@@ -26,6 +26,8 @@
     C6_7 --> O6_7[Increased Development Time]
     C6_7 --> O6_8[Potential Bugs]
 
+
+```
 
 ## Iteration 7
 
