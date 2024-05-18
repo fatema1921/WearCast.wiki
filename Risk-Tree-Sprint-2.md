@@ -81,12 +81,12 @@
     
 
 ```
-## Iteration 9
+## week 9
 
 ```mermaid
     graph TD
 
- R9[Iteration 9 Risks]
+ R9[week 9 Risks]
     R9 --> R9_1[Time Constraints]
     R9_1 --> C9_1[Insufficient Time for Tasks]
     R9_1 --> C9_2[Tight Deadlines]
