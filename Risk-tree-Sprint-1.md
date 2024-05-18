@@ -22,10 +22,9 @@ graph TD
     R4 --> R4_3[Concerned about Using C++]
     R4_3 --> C4_7[Lack of Expertise]
     C4_7 --> O4_7[Extended Development Time]
-Week 5 Risk Tree
 
-mermaid
-Copy code
+
+
 graph TD
     R5[Iteration 5 Risks]
     R5 --> R5_1[Converting Temperature Data to Celsius]
