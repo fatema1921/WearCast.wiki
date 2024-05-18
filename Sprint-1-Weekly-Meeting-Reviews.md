@@ -46,7 +46,7 @@ Moving forward, a dedicated planning session is recommended to address these con
 
 ## Week 5: Laying the Bricks for a Functional Prototype
 
-Week 5 saw the project take its initial shape as we delved into website design and sensor integration. The team's creative juices flowed as they sketched and constructed website wireframes, laying the groundwork for a user-friendly and intuitive interface.
+Week 5 saw the project take its initial shape as we delved into website design and sensor integration. The team's creative juices flowed as they sketched and constructed [website wireframes](https://git.chalmers.se/courses/dit113/2024/group-17/WearCast/-/wikis/Website-Wireframes), laying the groundwork for a user-friendly and intuitive interface.
 
 Moving from the design phase to functionality, we successfully established communication between the temperature sensor and the Wio terminal. This critical step allowed us to read and display real-time temperature data directly on the terminal. Building on this success, the team tackled the integration of a temperature and humidity sensor. Similar to the temperature sensor, we implemented data reading and display functionalities on the Wio terminal.
 
