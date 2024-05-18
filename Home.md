@@ -1,5 +1,7 @@
 # WearCast | Wiki
 
+![black_wearcast_logo.png](uploads/59b8354c719eacd2bc3643b496a840dd/black_wearcast_logo.png)
+
 [[_TOC_]]
 
 ## Project Description
