@@ -1,10 +1,10 @@
 
 
-## iteration 4 
+## week 4 
 
 ```mermaid
 graph TD
-    R4[Iteration 4 Risks]
+    R4[week 4 Risks]
     R4 --> R4_1[Concerned about Start Point]
     R4_1 --> C4_1[Unclear Requirements]
     R4_1 --> C4_3[Lack of Resources]
@@ -25,11 +25,11 @@ graph TD
 
 ```
 
-## iteration 5 
+## week 5 
 
 ```mermaid
      graph TD
- R5[Iteration 5 Risks]
+ R5[week 5 Risks]
     R5 --> R5_1[Converting Temperature Data to Celsius]
     R5_1 --> C5_1[Incorrect Conversion Formula]
     C5_1 --> O5_1[Faulty Measurements]
