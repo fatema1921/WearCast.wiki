@@ -3,7 +3,6 @@
 
 ```mermaid
     graph TD
-
     R6[Iteration 6 Risks]
     R6 --> R6_1[Setting up the development environment to function optimally with VS Code]
     R6_1 --> C6_1[Configuration Issues]
