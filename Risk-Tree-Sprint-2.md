@@ -78,6 +78,6 @@
     R8_4 --> C8_7[Tight Deadlines]
     R8_4 --> C8_8[Schedule Conflicts]
     C8_7 --> O8_7[Rushed Deliverables]
-    C8_8 --> O8_8[Missed Milestones]
+    
 
 ```
