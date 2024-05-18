@@ -81,3 +81,22 @@
     
 
 ```
+## Iteration 8
+
+```mermaid
+    graph TD
+
+ R9[Iteration 9 Risks]
+    R9 --> R9_1[Time Constraints]
+    R9_1 --> C9_1[Insufficient Time for Tasks]
+    R9_1 --> C9_2[Tight Deadlines]
+    C9_1 --> O9_1[Rushed Work]
+    C9_2 --> O9_2[Missed Deliverables]
+
+    R9 --> R9_2[Unclear Specification for Wiki Content]
+    R9_2 --> C9_3[Lack of Guidelines]
+    R9_2 --> C9_4[Undefined Scope]
+    C9_3 --> O9_3[Inconsistent Content]
+    C9_4 --> O9_4[Incomplete Documentation]
+
+```
