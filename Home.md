@@ -1,6 +1,6 @@
 # WearCast | Wiki
 
-![black_wearcast_logo.png](uploads/59b8354c719eacd2bc3643b496a840dd/black_wearcast_logo.png)
+![black_wearcast_logo.png](uploads/59b8354c719eacd2bc3643b496a840dd/black_wearcast_logo.png){width=578 height=105}
 
 [[_TOC_]]
 
