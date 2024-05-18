@@ -2,11 +2,7 @@
 
 ## **WearCast** | Wiki
 
-> :house: [Home](https://git.chalmers.se/courses/dit113/2024/group-17/project/-/wikis/Home)
-
-#### Overview
-
-* [**Technical Stacks and Tools**](https://git.chalmers.se/courses/dit113/2024/group-17/WearCast/-/wikis/Technical-Stack-and-Tools)
+> :house: [**Home**](https://git.chalmers.se/courses/dit113/2024/group-17/project/-/wikis/Home)
 
 #### Milestones & Sprints
 
@@ -27,5 +23,7 @@
 #### **Miscellaneous**
 
 * [Team Contract](https://git.chalmers.se/courses/dit113/2024/group-17/WearCast/-/wikis/Team-Contract)
+* [Technical Stacks and Tools](https://git.chalmers.se/courses/dit113/2024/group-17/WearCast/-/wikis/Technical-Stack-and-Tools)
 * [System Architecture Diagram](https://git.chalmers.se/courses/dit113/2024/group-17/project/-/wikis/System-Architecture-Diagram)
 * [GANTT](https://git.chalmers.se/courses/dit113/2024/group-17/WearCast/-/wikis/GANTT)
+* Wireframes
