@@ -1,8 +1,9 @@
 
-## Week 6 Risk Tree
+## iteration 6 
 
 ```mermaid
     graph TD
+
     R6[Iteration 6 Risks]
     R6 --> R6_1[Setting up the development environment to function optimally with VS Code]
     R6_1 --> C6_1[Configuration Issues]
@@ -24,13 +25,15 @@
     R6_4 --> C6_7[Lack of Documentation]
     C6_7 --> O6_7[Increased Development Time]
     C6_7 --> O6_8[Potential Bugs]
+
 ```
 
-## Week 7 Risk Tree
+## iteration 7
 
 
     ```mermaid
       graph TD
+
     R7[Iteration 7 Risks]
     R7 --> R7_1[Temperature & Humidity Sensor Malfunctioning]
     R7_1 --> C7_1[Hardware Failure]
@@ -43,4 +46,5 @@
     R7_2 --> C7_4[Insufficient Planning]
     C7_3 --> O7_3[Rushed Implementation]
     C7_4 --> O7_4[Overloaded Team]
+
  ```
