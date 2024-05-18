@@ -18,7 +18,7 @@ In Sprint 1 we learned how to use new platforms and gained experience in using C
   * Corresponding artifact: Acceptance Criteria of issue #1
 * **Vertical slicing**:
   * Each user story covers all the layers of a feature including backend, connectivity, and frontend and no two user stories are dependent on each other. More specifically, each user story covers the connectivity part, Wio terminal display, and website display. Vertical Slicing is also reflected in the acceptance criteria of each issue.
-  * Corresponding artifact: List of requirements for sprint 1.
+  * Corresponding artifact: List of [requirements for sprint 1](https://git.chalmers.se/courses/dit113/2024/group-17/WearCast/-/wikis/Sprint-1#list-of-requirements).
 * **Git Workflow**:
   * We used the “add, commit, push'' and "feature branch" approaches, did not push code directly to the main (except for the Wio skeleton), and did not merge a feature branch to the main until all the acceptance criteria of the corresponding issue were fulfilled. The issue was closed after merging its branch to the main and the corresponding branch was deleted.
   * Corresponding artifact: Issues on Gitlab
