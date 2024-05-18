@@ -1,46 +1,48 @@
+# Risk Trees for Iterations
+
 ## Week 4 Risk Tree
 
 ```mermaid
 graph TD
-    R[iteration 4 Risks]
-    R --> R1[Concerned about Start Point]
-    R1 --> C1[Unclear Requirements]
-    R1 --> C3[Lack of Resources]
-    C1 --> O1[Updated Requirements]
-    C3 --> O3[Delayed Start]
+    R4[Iteration 4 Risks]
+    R4 --> R4_1[Concerned about Start Point]
+    R4_1 --> C4_1[Unclear Requirements]
+    R4_1 --> C4_3[Lack of Resources]
+    C4_1 --> O4_1[Updated Requirements]
+    C4_3 --> O4_3[Delayed Start]
 
-    R --> R2[Sickness]
-    R2 --> C4[Team Member Illness]
-    R2 --> C5[Extended Sick Leave]
-    R2 --> C6[Insufficient Backup]
-    C4 --> O4[Reduced Productivity]
-    C5 --> O5[Project Delay]
-    C6 --> O6[Increased Workload]
+    R4 --> R4_2[Sickness]
+    R4_2 --> C4_4[Team Member Illness]
+    R4_2 --> C4_5[Extended Sick Leave]
+    R4_2 --> C4_6[Insufficient Backup]
+    C4_4 --> O4_4[Reduced Productivity]
+    C4_5 --> O4_5[Project Delay]
+    C4_6 --> O4_6[Increased Workload]
 
-    R --> R3[Concerned about Using C++]
-    R3 --> C7[Lack of Expertise]
-    C7 --> O7[Extended Development Time]
-  
+    R4 --> R4_3[Concerned about Using C++]
+    R4_3 --> C4_7[Lack of Expertise]
+    C4_7 --> O4_7[Extended Development Time]
+Week 5 Risk Tree
 
-
-
+mermaid
+Copy code
 graph TD
-    R[iteration 5 Risks]
-    R --> R1[Converting Temperature Data to Celsius]
-    R1 --> C1[Incorrect Conversion Formula]
-    C1 --> O1[Faulty Measurements]
+    R5[Iteration 5 Risks]
+    R5 --> R5_1[Converting Temperature Data to Celsius]
+    R5_1 --> C5_1[Incorrect Conversion Formula]
+    C5_1 --> O5_1[Faulty Measurements]
 
-    R --> R2[Usage of VS Code for Uploading Sketches]
-    R2 --> C4[VS Code Configuration Errors]
-    R2 --> C5[Compatibility Issues with Plugins]
-    R2 --> C6[Upload Failures]
-    C4 --> O4[Development Delays]
-    C5 --> O5[Debugging Challenges]
-    C6 --> O6[Deployment Problems]
+    R5 --> R5_2[Usage of VS Code for Uploading Sketches]
+    R5_2 --> C5_4[VS Code Configuration Errors]
+    R5_2 --> C5_5[Compatibility Issues with Plugins]
+    R5_2 --> C5_6[Upload Failures]
+    C5_4 --> O5_4[Development Delays]
+    C5_5 --> O5_5[Debugging Challenges]
+    C5_6 --> O5_6[Deployment Problems]
 
-    R --> R3[Conflicting Schedules]
-    R3 --> C7[Team Availability Issues]
-    R3 --> C8[Overlapping Deadlines]
-    C7 --> O7[Missed Meetings]
-    C8 --> O8[Project Delays]
+    R5 --> R5_3[Conflicting Schedules]
+    R5_3 --> C5_7[Team Availability Issues]
+    R5_3 --> C5_8[Overlapping Deadlines]
+    C5_7 --> O5_7[Missed Meetings]
+    C5_8 --> O5_8[Project Delays]
     
