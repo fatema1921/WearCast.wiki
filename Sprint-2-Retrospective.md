@@ -25,7 +25,7 @@ Notably, between iterations 7-9, a significant amount of our team members got si
 
 One such problem happened during iteration 5 when we started dealing with sensor issues. Our humidity sensor malfunctioned, leading us to look for other options. We attempted to access a replacement from the SKIP organisation but it was not successful due to their sensor types not being GROVE and therefore compatibility issues with the Wio terminal. Eventually, we borrowed a sensor from another team, so integration and testing took longer than anticipated, significantly affecting the timeline for issue #5 Display humidity. 
 
-Additionally,  testing various sensor setups on the Wio terminal and making all of them work together consumed significant time, considering our team's limited hardware experience and the lack of comprehensive tutorials.
+Additionally,  testing various sensor setups on the Wio terminal and making all of them work together consumed significant time, considering our team's limited hardware experience.
 
 - **Svelte framework challenges**
  
