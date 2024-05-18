@@ -8,4 +8,4 @@ Including Sprint 1 and Sprint 2
 
 ## v2.0 - final version
 
-![Final Version GANTT.jpg](uploads/a4dfecaa32228b3e25dccbbefe349766/Final_Version_GANTT.jpg)
+![GANTT-Final-Version.jpg](uploads/43641ce7044b493fa3e0ef5644882d11/GANTT-Final-Version.jpg)
