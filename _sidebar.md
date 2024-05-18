@@ -21,6 +21,7 @@
    * [Gantt Sprint 2](https://git.chalmers.se/courses/dit113/2024/group-17/WearCast/-/wikis/Gantt-Chart-Sprint-2)
    * [Weekly Meetings Review](https://git.chalmers.se/courses/dit113/2024/group-17/WearCast/-/wikis/Sprint-2-Weekly-Meeting-Review)
    * [Sprint 2 Delivery and Challenges](https://git.chalmers.se/courses/dit113/2024/group-17/WearCast/-/wikis/Sprint-2-Delivery-and-Challenges)
+   * [Risk Tree](https://git.chalmers.se/courses/dit113/2024/group-17/WearCast/-/wikis/Risk-Tree-Sprint-2#week-6-risk-tree)
    * [Retrospective](https://git.chalmers.se/courses/dit113/2024/group-17/WearCast/-/wikis/Sprint-2-Retrospective)
 
 #### **Miscellaneous**
