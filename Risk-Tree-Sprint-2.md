@@ -32,7 +32,6 @@
 
     ```mermaid
       graph TD
-
     R7[Iteration 7 Risks]
     R7 --> R7_1[Temperature & Humidity Sensor Malfunctioning]
     R7_1 --> C7_1[Hardware Failure]
