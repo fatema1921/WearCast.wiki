@@ -21,11 +21,13 @@ In Sprint 1 we learned how to use new platforms and gained experience in using C
   * Corresponding artifact: List of [requirements for sprint 1](https://git.chalmers.se/courses/dit113/2024/group-17/WearCast/-/wikis/Sprint-1#list-of-requirements).
 * **Git Workflow**:
   * We used the “add, commit, push'' and "feature branch" approaches, did not push code directly to the main (except for the Wio skeleton), and did not merge a feature branch to the main until all the acceptance criteria of the corresponding issue were fulfilled. The issue was closed after merging its branch to the main and the corresponding branch was deleted.
-  * Corresponding artifact: Issues on Gitlab
+  * Corresponding artifact: [Issues](https://git.chalmers.se/courses/dit113/2024/group-17/WearCast/-/issues/?sort=created_date&state=all&first_page_size=20) on Gitlab
 * **MQTT**:
   * Our system follows the Pub-Sub pattern for connectivity between the Wio terminal and the website using the public EMQX MQTT Broker. MQTT is a PubSub protocol that we use to be able to publish the data from sensors and subscribe to that data from the web end.
-  * Corresponding artifact: System architecture diagram + demo of MQTT communication.
+  * Corresponding artifact: [System architecture diagram](https://git.chalmers.se/courses/dit113/2024/group-17/project/-/wikis/System-Architecture-Diagram) + demo of MQTT communication.
 
 ## Challenges
 
-During Sprint 1, our group encountered several challenges regarding how to work with the Wio terminal and the sensors. As we were experimenting with hardware-software integration for the first time, we invested significant time in researching resources and understanding how to connect the Wio terminal and sensors, figuring out the most suitable language for our project, and conducting thorough testing to evaluate their compatibility with our goals. We also found it somewhat difficult to write clear and comprehensive requirements, user stories, and acceptance criteria due to our limited understanding of the project while still being in the elaboration phase. Furthermore, integrating the temperature data into the website and ensuring compatibility across the Wio terminal and the browser turned out to be more challenging than expected.
+During Sprint 1, our group encountered several challenges regarding how to work with the Wio terminal and the sensors. As we were experimenting with hardware-software integration for the first time, we invested significant time in researching resources and understanding how to connect the Wio terminal and sensors, figuring out the most suitable language for our project, and conducting thorough testing to evaluate their compatibility with our goals. 
+
+We also found it somewhat difficult to write clear and comprehensive requirements, user stories, and acceptance criteria due to our limited understanding of the project while still being in the elaboration phase. Furthermore, integrating the temperature data into the website and ensuring compatibility across the Wio terminal and the browser turned out to be more challenging than expected.
