@@ -1,6 +1,8 @@
-# Project GANTT
+## Introduction
 
-Including Sprint 1 and Sprint 2
+Throughout the project, we utilized a Gantt chart as a visual project management tool. A Gantt chart displays project tasks along a horizontal timeline, with bars representing the duration of each task. This tool proved invaluable for planning and tracking our progress. It allowed us to effectively allocate resources, monitor deadlines, and identify potential bottlenecks during the development process. 
+
+Let's take a closer look at the Gantt chart of the whole project (including Sprint 1 and 2) to see how it guided our project journey:
 
 ## v1.0
 
