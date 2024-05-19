@@ -21,6 +21,8 @@ At the beginning of Spring 2, the team decided to utilize the Svlete (Javascript
   * The team has continuously documented the progress using different project management tools and software engineering methodologies. Some of them are the [GANTT](https://git.chalmers.se/courses/dit113/2024/group-17/WearCast/-/wikis/GANTT) chart, Kanban board (we used the issues board on Gitlab and Miro), [Software Architecture Diagram](https://git.chalmers.se/courses/dit113/2024/group-17/project/-/wikis/System-Architecture-Diagram), Wireframes for the UI, and comments in the code.
   * Corresponding artifact: Wiki and [README](https://git.chalmers.se/courses/dit113/2024/group-17/WearCast/-/blob/main/README.md) on Gitlab
 * CI and Automated Build:
+  * Continuous Integration (CI) automates integrating code changes into a central repository, facilitating early detection of conflicts. We implemented a basic form of CI by focusing on automated builds. For the web part of the project, npm streamlined building tasks like bundling, minification, and dependency management. For the Wio terminal and C++ code, we used Arduino CLI to configure the automated build. This initial step towards CI lays the foundation for a more comprehensive pipeline with automated testing and deployment in the future.
+  * Corresponding artifact: CI pipeline of the project
 
 ## Challenges
 
