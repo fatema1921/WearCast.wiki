@@ -49,3 +49,13 @@ With the project nearing completion, the team acknowledged the need to clearly d
 However, the ever-present challenge of time constraints continued to exert pressure. The team grappled with the lack of a clear specification for Wiki content, hindering its efficiency.
 
 Moving forward, the team will finalize the Wiki and Readme documentation, ensuring all project information is readily accessible. A dedicated session to discuss and document out-of-scope functionalities is recommended for future clarity. Week 9 served as a testament to the team's perseverance and collaborative spirit, culminating in the successful merging of branches and bringing the project closer to the finish line.
+
+## Week 10: Wrapping Up the Project and Final Presentation
+
+The team acknowledged the successful completion and delivery of the project by the end of Week 9. This accomplishment is a testament to the team's hard work, dedication, and collaborative spirit. Emphasis was placed on the meticulous refining and finalization of project documentation, including the Wiki and readme file. This ensures comprehensive information is readily accessible for future reference.
+
+The team confirmed that all project-related issues on GitLab have been closed, signifying a clean and well-managed project. It was also acknowledged by team members that a project-wide refactoring was successfully completed which  demonstrates the team's commitment to writing clean, efficient, and maintainable code.
+
+The creation of a well-polished demo video serves as a valuable tool for showcasing the project's functionalities to a wider audience. After the wrap-up discussions, the majority of the meeting focused on strategizing and preparing for the upcoming project presentation.
+
+Week 10 marked a successful culmination of the project. The team delivered a well-documented and well-refactored project, with a well-explained demo video to showcase its capabilities. The final meeting focused on strategizing for a compelling presentation, ensuring the project's value and achievements are effectively communicated.
