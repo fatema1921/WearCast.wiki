@@ -16,11 +16,11 @@ At the beginning of Spring 2, the team decided to utilize the Svlete (Javascript
 
 * Merge Request:
   * Each branch was assigned to one person and the rest of the group could contribute to that branch. The merge requests were reviewed by a member who was not an assignee of that branch. 
-  * Corresponding artifact: Merged merge requests on Gitlab
+  * Corresponding artifact: [Merged merge requests](https://git.chalmers.se/courses/dit113/2024/group-17/WearCast/-/merge_requests?scope=all&state=merged) on Gitlab
 * Documentation:
   * The team has continuously documented the progress using different project management tools and software engineering methodologies. Some of them are the [GANTT](https://git.chalmers.se/courses/dit113/2024/group-17/WearCast/-/wikis/GANTT) chart, Kanban board (we used the issues board on Gitlab and Miro), [Software Architecture Diagram](https://git.chalmers.se/courses/dit113/2024/group-17/project/-/wikis/System-Architecture-Diagram), Wireframes for the UI, and comments in the code.
   * Corresponding artifact: Wiki and README on Gitlab
-* CI and Automated Build: \*
+* CI and Automated Build: 
 
 ## Challenges
 
