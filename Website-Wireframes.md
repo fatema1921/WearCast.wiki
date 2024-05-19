@@ -1,8 +1,10 @@
 ## Introduction
 
-During the initial stages of web development, we created wireframes to serve as a blueprint for the user interface (UI). Wireframes are low-fidelity representations of a website's layout, focusing on functionality and content organization. By utilizing wireframes, we were able to effectively plan the website's structure, user flows, and information hierarchy before diving into the design phase. 
+During the initial stages of web development, we created wireframes to serve as a blueprint for the user interface (UI). Wireframes are low-fidelity representations of a website's layout, focusing on functionality and content organization. By utilizing wireframes, we were able to effectively plan the website's structure, user flows, and information hierarchy before diving into the design phase.
 
 Let's explore the wireframes to see how they helped us conceptualize the user experience for our project:
+
+## Wireframes
 
 ![Image 2024-05-19 at 00.16.jpeg](uploads/5f4cd61adc27d79532319a6d21a379ad/Image_2024-05-19_at_00.16.jpeg)
 
